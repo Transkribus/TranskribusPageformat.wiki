@@ -8,3 +8,4 @@ Proposed changes to the PAGE format:
 - property sets
 - empty coordinates for text-lines
 
+cf. [READ Wiki](http://read02.uibk.ac.at/wiki/index.php/Technical_Meeting_Innsbruck_2016_02_Minutes#Page_Format)
